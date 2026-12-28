@@ -3,7 +3,12 @@
 </style><style>#prev:disabled{opacity:.35;cursor:default}#dates .ended,.ended,.past-events article{filter:grayscale(.9);color:#585858;background:#f0efec}.past-events{margin:16px 0}.past-events summary{cursor:pointer;padding:12px;font-weight:bold}.day .ended{display:block;font-size:12px;overflow-wrap:anywhere;border-radius:5px;padding:3px}</style><style>#dates small.ended{max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;line-height:1.3}#events .past-events article,.past-events .card.ended{background:#f2f2f2;color:#565656;filter:grayscale(1)}@media(max-width:800px){#dates small.ended{background:#9b9b9b;overflow:hidden;vertical-align:middle}.day .ended{font-size:10px;padding:2px}}</style><style>html{overflow-x:clip} [id]{scroll-margin-top:8px}</style><style>
 article:has(.ffhit),.ffpart{position:relative;isolation:isolate}
 body article a.ffhit{display:block!important;position:absolute!important;inset:0!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;z-index:2;border-radius:inherit;cursor:pointer}
-article a.ffhit:hover,article a.ffhit:focus-visible{outline:2px solid #448473;outline-offset:-2px;background:#529c810c!important}
+body article a.ffhit:hover{outline:none}
+body article a.ffhit:focus-visible{outline:3px solid #925418;outline-offset:-3px}
+:is(article,.ffpart):has(>a.ffhit){transition:background-color .18s ease}
+@media(hover:hover){:is(article,.ffpart):has(>a.ffhit:hover){background:#fff0bf!important}}
+:is(article,.ffpart):has(>a.ffhit:active){background:#ffe39a!important;transition:none}
+@media(prefers-reduced-motion:reduce){:is(article,.ffpart):has(>a.ffhit){transition:none}}
 .ffpart{border-radius:12px;padding:8px 10px;background:#fff9ed;margin-top:8px}
 #berry .berrytop{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:center;margin:18px 0}
 #berry .berrytop img{display:block;width:100%;height:auto;border-radius:20px}
